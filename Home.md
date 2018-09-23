@@ -17,6 +17,7 @@ We don't know yet. Video will capture a blowhole in various states. Multiple ima
 We don't know yet. This is also an accuracy concern we will consider moving forward.
 
 * Is there existing photo recognition software out there that we can utilize for this photo ID process?
+
 Yes. There are many tools you can use. We a leveraging Keres in our image matching process.
 
 * Can the above mentioned software work in real time with video footage?
