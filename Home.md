@@ -32,5 +32,6 @@ We don't know
 * Feed Stills to program and compare, and identify specific blowholes
 
 ## Moving Forward
+* More Data Better Accuracy!
 * Need a dataset of unique whales and their identifier (name, etc)
 * Need a more positive images of the unique whales
